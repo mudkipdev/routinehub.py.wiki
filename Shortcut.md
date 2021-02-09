@@ -20,6 +20,7 @@ shortcut = Shortcut(5000)
 ### Getting a shortcut by URL
 Just as easily as getting a `Shortcut` object with an ID, you can get it with a URL like so:
 ```py
+# All of these will work. :)
 shortcut = Shortcut("https://routinehub.co/shortcut/5000")
 shortcut = Shortcut("http://routinehub.co/shortcut/5000")
 shortcut = Shortcut("routinehub.co/shortcut/5000")
