@@ -1,3 +1,5 @@
+Represents a Siri Shortcut.
+
 | Attribute   | Explanation                                                           |
 |-------------|-----------------------------------------------------------------------|
 | `id`        | The shortcut's ID. This is what you see in the URL.                   |
